@@ -3,7 +3,7 @@
 Nesne Tabanlı Programlama (YMH 219) dersi için geliştirilen, Flappy Bird benzeri basit bir Windows Forms oyunu. Kuş klavye ile zıplatılır, yer çekimiyle aşağı düşer ve sağdan gelen borulara çarpmadan geçilmeye çalışılır.
 
 ## Kullanılan Teknolojiler
-- C# / .NET 10
+- C# / .NET 10.0
 - Windows Forms (Timer, KeyDown olayı, PictureBox, Label, Button)
 - Visual Studio 2022
 - Harici NuGet paketi kullanılmamıştır.
