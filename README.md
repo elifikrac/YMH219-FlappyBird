@@ -34,9 +34,17 @@ Nesne Tabanlı Programlama (YMH 219) dersi için geliştirilen, Flappy Bird benz
 | `Form1` | Arayüz, Timer ile oyun döngüsü ve klavye olayları |
 
 ## Ekran Görüntüleri
-![Oyun ekranı](screenshots/oyun.png)
+**Başlangıç ekranı**
 
-![Game Over ekranı](screenshots/gameover.png)
+![Başlangıç ekranı](screenshots/Start.png)
+
+**Oyun sırasında**
+
+![Oyun ekranı](screenshots/Game.png)
+
+**Game Over ekranı**
+
+![Game Over ekranı](screenshots/GameOver.png)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Kuş ve borular basit renkli kutular olarak gösterilmektedir.
